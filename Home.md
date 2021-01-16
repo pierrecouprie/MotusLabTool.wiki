@@ -55,10 +55,11 @@ Une première phase a consisté à enregistrer des répétitions et des concerts
 Nombre d'œuvres et de concerts enregistrés :
 
 * 2015 | concerts : 2 | œuvres : 7 | Expérimentations du dispositif d'enregistrement
-* 2016 | concerts : 28 | œuvres : 85	
+* 2016 | concerts : 28 | œuvres : 85 | MotusLabTool version 1
 * 2017 | concerts : 31 | œuvres : 80	
 * 2018 | concerts : 25 | œuvres : 83	
-* 2019 | concerts : 23 | œuvres : 85
+* 2019 | concerts : 23 | œuvres : 85 | MotusLabTool version 2
+* 2020 | concerts : 18 | œuvres : 50
 
 Conférence de Nathanaëlle Raboisson et Pierre Couprie enregistrée lors de journées d'informatique musicale le 19 mai 2017 à l'Ircam :
 [https://medias.ircam.fr/x7850da](Une expérience de captation et d'analyse de l'interprétation acousmatique) (32:36)
