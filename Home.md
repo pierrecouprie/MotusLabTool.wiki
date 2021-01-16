@@ -105,7 +105,8 @@ Documentaire sur les workshops réalisés au CRR de Paris : [https://www.youtub
 
 * [Centre de Recherche en Informatique et Création Musicale](http://cicm.mshparisnord.org/) (laboratoire Musidanse, EA 1572)
 * [Équipe "Lutheries - Acoustique - Musique"](http://www.lam.jussieu.fr/) (LAM) de l'Institut Jean le Rond d'Alembert de Sorbonne Université
- 
+
+
 ![](http://www.pierrecouprie.fr/wp-content/uploads/2019/10/thumb_IMG_2375_1024.jpg)
 ![](http://www.pierrecouprie.fr/wp-content/uploads/2019/10/IMG_2936.jpg)
 
