@@ -71,10 +71,14 @@ _ Une expérience de captation et d'analyse de l'interprétation acousmatique (3
 
 Partenaires :
 
-* Collegium Musicæ de Sorbonne Université
-* Pôle Supérieur D'enseignement Artistique Paris Boulogne-Billancourt
-* CRR de Paris
-* Tempo Reale (Florence, Italie)
+* [Collegium Musicæ](www.collegium.musicae.sorbonne-universite.fr/fr/index.html) de Sorbonne Université
+* [Pôle Supérieur D'enseignement Artistique Paris Boulogne-Billancourt](www.pspbb.fr)
+* [CRR de Paris](crr.paris.fr/CRR_de_Paris.html)
+* [Tempo Reale](temporeale.it/) (Florence, Italie)
+* [CRR d'Aubervillers](https://www.crr93.fr/evenement/planete-acousmonium/)
+
+![](http://www.collegium.musicae.sorbonne-universite.fr/_resources-images/RESSOURCES/photos/acousmatique/acousmatique2_330x330.jpg)
+![](http://www.pierrecouprie.fr/wp-content/uploads/2019/10/IMG_3431.jpg)
  
 Depuis 2017, nous menons une étude sur l’apprentissage de l’interprétation acousmatique. L’objectif est triple :
 
@@ -87,51 +91,53 @@ Nous avons réalisé deux principales études :
 * durant trois ateliers d'apprentissage de l'interprétation au CRR de Paris avec les étudiants de la classe de Denis Dufour d’octobre 2017 à juin 2018 ;
 * durant les stages de formation réalisés pendant le festival Futura d’août 2017 à 2019 à Crest dans la Drôme.
 
-En parallèle, nous menons aussi des études lors de workshops réalisés par la compagnie Motus dans divers lieux comme le centre Tempo Reale à Florence en septembre 2019.
+En parallèle, nous menons aussi des études lors de workshops réalisés par la compagnie Motus dans divers lieux comme le centre Tempo Reale à Florence en septembre 2019 ou le CRR d'Aubervillers en janvier 2020.
 
 Ces études ont montré la proximité forte entre l’apprentissage de l’interprétation acousmatique et de l’apprentissage d’un instrument acoustique. Les mêmes difficultés ont été identifiées chez les apprenants comme le manque de précision des gestes y compris dans la répétition, la difficulté à anticiper certains gestes, les problèmes de mémorisation des œuvres complexes ou la difficulté à englober l’œuvre dans son ensemble.
 
 Depuis sa dernière version, le logiciel MotusLabTool intègre des fonctions spécifiques pour l’apprentissage de l’interprétation : enregistrement et lecture sur l’acousmonium, lecture partielle permettant de travailler certains groupes de potentiomètres, visualisation des ouvertures de potentiomètres sur un plan d’implantation dynamique, etc.
 
-Documentaire sur les workshops réalisés au CRR de Paris : https://www.youtube.com/watch?v=OeXRbljYSgU
+Documentaire sur les workshops réalisés au CRR de Paris : [https://www.youtube.com/watch?v=OeXRbljYSgU](https://www.youtube.com/watch?v=OeXRbljYSgU)
 
+![](https://i.vimeocdn.com/video/769207255_1280x720.jpg)
 
-
-
-
-Étape 3 : Simulation d’un acousmonium en réalité virtuelle
+## Étape 3 : Simulation d’un acousmonium en réalité virtuelle
 
 Partenaires :
 
-Centre de Recherche en Informatique et Création Musicale (laboratoire Musidanse, EA 1572)
-Équipe "Lutheries - Acoustique - Musique" (LAM) de l'Institut Jean le Rond d'Alembert de Sorbonne Université
+* [Centre de Recherche en Informatique et Création Musicale](http://cicm.mshparisnord.org/) (laboratoire Musidanse, EA 1572)
+* [Équipe "Lutheries - Acoustique - Musique"](http://www.lam.jussieu.fr/) (LAM) de l'Institut Jean le Rond d'Alembert de Sorbonne Université
  
+![](http://www.pierrecouprie.fr/wp-content/uploads/2019/10/thumb_IMG_2375_1024.jpg)
+![](http://www.pierrecouprie.fr/wp-content/uploads/2019/10/IMG_2936.jpg)
 
-Depuis 2019, nous avons commencé une collaboration avec la chercheuse et artiste Christine Webster du laboratoire Musidanse de l’Université Paris 8 pour la réalisation d’un acousmonium en réalité virtuelle. Durant une semaine, nous avons expérimenté dans le logiciel Unity la création d’un orchestre de haut-parleur en interaction avec l’acousmonium de la compagnie musicale Motus. Les premiers résultats ont été très concluants et nous invitent à continuer dans cette direction. Nous avons ainsi collaboré avec le LAM de l'Institut Jean le Rond d'Alembert de Sorbonne Université afin de réaliser des mesures acoustiques précises de chaque type de haut-parleurs utilisé dans l’acousmonium de concert.
+Depuis 2019, nous avons commencé une collaboration avec la chercheuse et artiste [Christine Webster](http://soundwebster.wordpress.com/) du laboratoire Musidanse de l’Université Paris 8 pour la réalisation d’un acousmonium en réalité virtuelle. Durant une semaine, nous avons expérimenté dans le logiciel Unity la création d’un orchestre de haut-parleur en interaction avec l’acousmonium de la compagnie musicale Motus. Les premiers résultats ont été très concluants et nous invitent à continuer dans cette direction. Nous avons ainsi collaboré avec le LAM de l'Institut Jean le Rond d'Alembert de Sorbonne Université afin de réaliser des mesures acoustiques précises de chaque type de haut-parleurs utilisé dans l’acousmonium de concert.
 
 L’objectif à terme est de réunir les résultats de ces recherches dans le logiciel MotusLabTool afin d’en faire aussi un outil d’écoute binaural et de travail pour les étudiants.
 
-
-
-Étape 4 : Enregistrement ambisonique de concerts acousmatiques
+## Étape 4 : Enregistrement ambisonique de concerts acousmatiques
 
 Partenaires :
 
-Ministère de la Culture
-Doshisha Women’s College of Liberal Arts (Kyoto, Japon)
-Université Seika (Kyoto, Japon)
+* Ministère de la Culture
+* Doshisha Women’s College of Liberal Arts (Kyoto, Japon)
+* Université Seika (Kyoto, Japon)
+
 À partir de 2020, nous allons commencer une série d’expérimentation d’enregistrements de concerts à l’aide d’un microphone ambisonique d’ordre 1. La même étude est en cours de réalisation au Doshisha Women’s College of Liberal Arts et à l’Université Seika sur des acousmoniums différents. L’objectif est de collaborer en partageant des enregistrements et en réalisant des réunions de travail et des workshops en France et au Japon à partir d'octobre 2020.
 
+# Publications
 
+## Publications sur le projet
 
-Publications
+* Nathanaëlle Raboisson, Pierre Couprie, « Une expérience de captation et d’analyse de l’interprétation acousmatique », in Couprie P., Davy-Rigaux C., Genevois H., Liao L.-N., Malt M., Maniguet T., Mifune M.-F. (éd.) Journées d’informatique musicale, Paris, Collegium Musicæ, 2017, en ligne : [https://hal.archives-ouvertes.fr/hal-01525481/document](https://hal.archives-ouvertes.fr/hal-01525481/document).
 
-Pierre Couprie, «Improvisation électroacoustique : analyse musicale, étude génétique et prospectives numériques », Revue de musicologie, 2012, 98 (1), p.149-170 (https://hal.archives-ouvertes.fr/hal-01261200).
-Pierre Couprie. Prolégomènes à la représentation analytique des musiques électroacoustiques . Circuit : musiques contemporaines, Montréal : Presses de l'Université de Montréal, 2015, Contenir le sonore : les nouveaux profils de la notation, 25 (1), p.39-54 (https://hal.archives-ouvertes.fr/hal-01264219).
-Pierre Couprie. EAnalysis: developing a sound-based music analytical tool. Leigh Landy; Simon Emmerson. Expanding the Horizon of Electroacoustic Music Analysis, Expanding the Horizon of Electroacoustic Music Analysis, Cambridge University Press, 2016, p.170-194,(https://hal.archives-ouvertes.fr/hal-01290982​).
-Pierre Couprie. Le développement d’un outil d’aide à l’analyse musicale : bilan et perspectives musicologiques. Nicolas Marty. Musiques électroacoustiques. Analyses – Écoutes, Delatour, 2016, p.157-169, (https://hal.archives-ouvertes.fr/hal-01264216).
-Raboisson Nathanaëlle, « L’interprétation des musiques acousmatiques sur acousmonium ; pour la compréhension et la modélisation d’une esthétique de jeu », Présent Continu, 2016, (http://presentcontinu.com/linterpretation-des-musiques-acousmatiques-sur-acousmonium-pour-la-comprehension-et-la-modelisation-dune-esthetique-de-jeu/)
-Nathanaëlle Raboisson, Pierre Couprie, « Une expérience de captation et d’analyse de l’interprétation acousmatique », in Couprie P., Davy-Rigaux C., Genevois H., Liao L.-N., Malt M., Maniguet T., Mifune M.-F. (éd.) Journées d’informatique musicale, Paris, Collegium Musicæ, 2017, en ligne : https://hal.archives-ouvertes.fr/hal-01525481/document.
-Pierre Couprie, « Methods and Tools for Transcribing Electroacoustic Music », in S. Bhagwati, J. Bresson (éd.) Proceedings of the International Conference on Technologies for Music Notation and Representation — TENOR’18, Montréal, Université Concordia, 2018, http://tenor-conference.org/proceedings/2018/02_Couprie_tenor18.pdf.
-Pierre Couprie, « Nouvelles approches audionumériques pour l’analyse musicale », Musicologies nouvelles, vol. 5, 2018, p. 120-132, https://hal.archives-ouvertes.fr/hal-02084867.
-Pierre Couprie, « iAnalyse 5 : le développement d’un logiciel pour la musicologie numérique », in Journées d’informatique musicale, Bayonne, Université de Bordeaux/CNRS, 2019, https://jim2019.sciencesconf.org/resource/page/id/3.
+## Publications en lien avec le projet
+
+* Pierre Couprie, «Improvisation électroacoustique : analyse musicale, étude génétique et prospectives numériques », Revue de musicologie, 2012, 98 (1), p.149-170 [https://hal.archives-ouvertes.fr/hal-01261200](https://hal.archives-ouvertes.fr/hal-01261200).
+* Pierre Couprie. Prolégomènes à la représentation analytique des musiques électroacoustiques . Circuit : musiques contemporaines, Montréal : Presses de l'Université de Montréal, 2015, Contenir le sonore : les nouveaux profils de la notation, 25 (1), p.39-54 [https://hal.archives-ouvertes.fr/hal-01264219](https://hal.archives-ouvertes.fr/hal-01264219).
+* Pierre Couprie. EAnalysis: developing a sound-based music analytical tool. Leigh Landy; Simon Emmerson. Expanding the Horizon of Electroacoustic Music Analysis, Expanding the Horizon of Electroacoustic Music Analysis, Cambridge University Press, 2016, p.170-194,[https://hal.archives-ouvertes.fr/hal-01290982​](https://hal.archives-ouvertes.fr/hal-01290982​).
+* Pierre Couprie. Le développement d’un outil d’aide à l’analyse musicale : bilan et perspectives musicologiques. Nicolas Marty. Musiques électroacoustiques. Analyses – Écoutes, Delatour, 2016, p.157-169, [https://hal.archives-ouvertes.fr/hal-01264216](https://hal.archives-ouvertes.fr/hal-01264216).
+* Raboisson Nathanaëlle, « L’interprétation des musiques acousmatiques sur acousmonium ; pour la compréhension et la modélisation d’une esthétique de jeu », Présent Continu, 2016, [http://presentcontinu.com/linterpretation-des-musiques-acousmatiques-sur-acousmonium-pour-la-comprehension-et-la-modelisation-dune-esthetique-de-jeu/](http://presentcontinu.com/linterpretation-des-musiques-acousmatiques-sur-acousmonium-pour-la-comprehension-et-la-modelisation-dune-esthetique-de-jeu/).
+* Pierre Couprie, « Methods and Tools for Transcribing Electroacoustic Music », in S. Bhagwati, J. Bresson (éd.) Proceedings of the International Conference on Technologies for Music Notation and Representation — TENOR’18, Montréal, Université Concordia, 2018, [http://tenor-conference.org/proceedings/2018/02_Couprie_tenor18.pdf](http://tenor-conference.org/proceedings/2018/02_Couprie_tenor18.pdf).
+* Pierre Couprie, « Nouvelles approches audionumériques pour l’analyse musicale », Musicologies nouvelles, vol. 5, 2018, p. 120-132, [https://hal.archives-ouvertes.fr/hal-02084867](https://hal.archives-ouvertes.fr/hal-02084867).
+* Pierre Couprie, « iAnalyse 5 : le développement d’un logiciel pour la musicologie numérique », in Journées d’informatique musicale, Bayonne, Université de Bordeaux/CNRS, 2019, [https://jim2019.sciencesconf.org/resource/page/id/3](https://jim2019.sciencesconf.org/resource/page/id/3).
