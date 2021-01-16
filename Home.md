@@ -1,6 +1,6 @@
 # Contexte et objectifs du projet
 
-Le projet de recherche a été initié par Nathanaëlle Raboisson, responsable du [laboratoire privé de recherche et d’innovation en art Motus Lab](http://motus.fr/index.php/recherche/) et Pierre Couprie, professeur des université en musicologie et technologie à l'Université d'Évry et chercheur au [Centre d'histoire culturelle des sociétés contemporaines](http://www.chcsc.uvsq.fr) de l'Université de Paris-Saclay.
+Le projet de recherche a été initié par Nathanaëlle Raboisson, responsable du [laboratoire privé de recherche et d’innovation en art Motus Lab](http://motus.fr/index.php/recherche/) et Pierre Couprie, professeur des universités en musicologie et technologie à l'Université d'Évry et chercheur au [Centre d'histoire culturelle des sociétés contemporaines](http://www.chcsc.uvsq.fr) de l'Université de Paris-Saclay.
 
 La musique acousmatique est une catégorie du genre électroacoustique composée en studio et interprétée sur un orchestre de haut-parleurs souvent nommé « acousmonium ». Ce dernier peut être constitué d'une dizaine à plus d'une centaine de haut-parleurs. Le musicien interprète la musique enregistrée sur support stéréophonique ou multipiste en répartissant le son sur les différents haut-parleurs à l'aide d'une console de diffusion. Les haut-parleurs ont bien souvent des couleurs et des qualités différentes, créant ainsi des plans sonores.
 
