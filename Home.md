@@ -130,6 +130,8 @@ Partenaires :
 ## Publications sur le projet
 
 * Nathanaëlle Raboisson, Pierre Couprie, « Une expérience de captation et d’analyse de l’interprétation acousmatique », in Couprie P., Davy-Rigaux C., Genevois H., Liao L.-N., Malt M., Maniguet T., Mifune M.-F. (éd.) Journées d’informatique musicale, Paris, Collegium Musicæ, 2017, en ligne : [https://hal.archives-ouvertes.fr/hal-01525481/document](https://hal.archives-ouvertes.fr/hal-01525481/document).
+* Nathanaëlle Raboisson, Christine Webster, Olivier Lamarche, Pierre Couprie, Hugues Genevois « Vers un acousmonium en immersion VR en ambisonie et binaural », in N. Hérold, C. Guichaoua, T. Mays (éd.), Journées d’informatique musicale, Université de Strasbourg/Faculté des Arts, Strasbourg, 2020, [https://jim2020.sciencesconf.org/data/pages/WEBSTER_C._RABOISSON_N._LAMARCHE_O._COUPRIE_P._GENEVOIS_H._Vers_un_acousmonium_en_immersion_VR_en_ambisonie_3D_et_binaural_1.pdf](https://jim2020.sciencesconf.org/data/pages/WEBSTER_C._RABOISSON_N._LAMARCHE_O._COUPRIE_P._GENEVOIS_H._Vers_un_acousmonium_en_immersion_VR_en_ambisonie_3D_et_binaural_1.pdf).
+* Nathanaëlle Raboisson, Pierre Couprie, « Acousmatic Music: Towards an Art of Performance », 2021, en préparation.
 
 ## Publications en lien avec le projet
 
